@@ -1,0 +1,307 @@
+/* ==========================================================
+   Speaking Club: Diplomatic Deception — AYBÜMUN
+   ========================================================== */
+
+/* ---------- Colors & fonts (change them here) ---------- */
+:root {
+  --blue-top: #001870;
+  --blue-bottom: #7daae6;
+  --navy: #001870;
+  --lime: white;
+  --lime-card: white;
+  --lime-hover: white;
+  --page-bg: #001870;
+  --dark-text: #001870;
+  --font-display: 'Montserrat', serif;
+  --font-body: 'Inter', sans-serif;
+}
+
+/* ---------- Basics ---------- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  font-weight: 500;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+p,
+ul {
+  margin: 0;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* ---------- Page frame ---------- */
+.page {
+  min-height: 100vh;
+  background: var(--page-bg);
+  padding: 40px 16px;
+}
+
+.container {
+  max-width: 640px;
+  margin: 0 auto;
+  overflow: hidden;
+  background: var(--blue-bottom);
+  color: var(--navy);
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25), 0 0 0 1px rgba(255, 255, 255, 0.05);
+}
+
+/* ---------- Hero ---------- */
+.hero {
+  aspect-ratio: 640 / 820;
+  background: linear-gradient(to bottom, var(--blue-top) 0%, var(--blue-bottom) 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 48px 24px 40px;
+  color: #fff;
+}
+
+.hero-logo {
+  width: 105px;        /* change this to make the logo bigger or smaller */
+  height: auto;        /* keeps the shape so it doesn't stretch */
+  display: block;
+  margin-bottom: 12px; /* space between the logo and the text below it */
+}
+
+.spacer {
+  flex: 1;
+}
+
+.aybumun-title {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 70px;
+  line-height: 1.02;
+  letter-spacing: -0.025em;
+  max-width: 560px;
+}
+
+.aybumun-subtitle {
+  margin-top: 14px;
+  font-size: 26px;
+  line-height: 1.4;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+/* ---------- Intro bullet list ---------- */
+.intro {
+  padding: 24px 60px;
+}
+
+.intro ul {
+  list-style: disc;
+  padding-left: 20px;
+  font-size: 20px;
+  line-height: 1.55;
+}
+
+.intro li + li {
+  margin-top: 20px;
+}
+
+.intro strong {
+  font-weight: 600;
+}
+
+/* ---------- Divider line ---------- */
+.divider {
+  display: flex;
+  justify-content: center;
+  padding: 32px 0;
+}
+
+.divider span {
+  display: block;
+  width: 500px;
+  height: 2px;
+  background: rgba(11, 31, 58, 0.25);
+}
+
+/* ---------- Rundown ---------- */
+.rundown-title {
+  padding: 0 36px 40px;
+  text-align: center;
+  font-size: 60px;
+  line-height: 1.1;
+  letter-spacing: 0.2em;
+  font-weight: 700;
+}
+
+.steps {
+  padding: 0 76px 40px;
+}
+
+.step {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  margin-bottom: 24px;
+}
+
+.step:last-child {
+  margin-bottom: 0;
+}
+
+.step-number {
+  flex-shrink: 0;
+  width: 40px;
+  height: 40px;
+  margin-top: 4px;
+  border-radius: 5px;
+  background: var(--lime);
+  color: var(--dark-text);
+  font-weight: 700;
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.step p {
+  font-size: 18px;
+  line-height: 28px;
+  padding-top: 0px;
+}
+
+/* ---------- Buttons ---------- */
+.button-row {
+  display: flex;
+  justify-content: center;
+  padding-bottom: 30px;
+}
+
+.btn-white,
+.btn-lime {
+  font-family: var(--font-display);
+  font-size: 18px;
+  color: #0a0a0a;
+  text-decoration: none;
+  white-space: nowrap;
+  display: inline-block;
+  font-weight: 700;
+  border-radius: 8px;
+  color: var(--dark-text);
+  transition: all 0.2s ease;
+}
+
+.btn-white {
+  display: inline-block;
+  background: #fff;
+  padding: 10px 40px;
+  font-size: 18px;
+}
+
+.btn-white:hover {
+  background: #e8e8e8;
+  transform: translateY(-2px);
+}
+
+.btn-lime {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  background: var(--lime);
+  padding: 14px 28px;
+  width: auto;
+  max-width: none;
+}
+
+.btn-lime:hover {
+  background: var(--lime-hover);
+  transform: translateY(-2px);
+}
+
+.btn-lime svg {
+  width: 22px;
+  height: 22px;
+  flex-shrink: 0;
+}
+
+/* ---------- Rules heading + lime card ---------- */
+.rules-title {
+  padding: 0 36px 40px;
+  text-align: center;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 46px;
+  line-height: 1.05;
+  letter-spacing: -0.025em;
+}
+
+.lime-section {
+  padding: 0 56px 48px;
+}
+
+.lime-card {
+  background: var(--lime-card);
+  border-radius: 10px;
+  padding: 28px 24px;
+  text-align: center;
+}
+
+.lime-card h2 {
+  font-family: var(--font-display);
+  font-weight: 550;
+  color: #1e1e1e;
+  font-size: 36px;
+  line-height: 1.02;
+  letter-spacing: -0.025em;
+  margin-bottom: 24px;
+}
+
+.lime-card h3 {
+  font-family: var(--font-display);
+  font-weight: 550;
+  color: #1e1e1e;
+  font-size: 36px;
+  line-height: 1.02;
+  letter-spacing: -0.025em;
+  margin-bottom: 24px;
+  margin-top: 0;
+}
+
+/* ---------- Footer ---------- */
+.footer {
+  padding: 0 40px;
+  text-align: center;
+}
+
+.footer .divider {
+  padding: 0 0 48px;
+}
+
+.footer-brand {
+  display: inline-block;
+  margin-bottom: 32px;
+  font-size: 50px;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  color: var(--navy);
+  transition: color 0.2s ease;
+}
+
+.footer-brand:hover {
+  color: var(--blue-top);
+}
+
+.footer-credit {
+  font-size: 15px;
+  line-height: 1.5;
+  color: rgba(11, 31, 58, 0.7);
+  padding-bottom: 48px;
+}

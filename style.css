@@ -399,6 +399,6 @@ a {
 /* Phone spacing — must stay BELOW the normal .event-info rule */
 @media (max-width: 600px) {
   .event-info {
-    margin-top: 40px;
+    margin-top: 64px;
   }
 }

@@ -295,7 +295,7 @@ a {
   letter-spacing: -0.025em;
   color: white;
   transition: color 0.2s ease;
-  shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25), 0 0 0 1px rgba(255, 255, 255, 0.05);
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25), 0 0 0 1px rgba(255, 255, 255, 0.05);
 }
 
 .footer-brand:hover {
@@ -380,7 +380,6 @@ a {
   border-radius: 12px;
   display: flex;
   flex-direction: column;
-  padding: 10px 16px;
 }
 
 .event-info a {
@@ -389,13 +388,17 @@ a {
   cursor: pointer;
   transition: background 0.2s ease, transform 0.2s ease;
 }
-.event-info a:hover {
-  background: rgba(255, 255, 255, 0.3);
-  transform: translateY(-2px);
-  @media (hover: hover) {
+
+@media (hover: hover) {
   .event-info a:hover {
     background: rgba(255, 255, 255, 0.3);
     transform: translateY(-2px);
   }
 }
+
+/* Phone spacing — must stay BELOW the normal .event-info rule */
+@media (max-width: 600px) {
+  .event-info {
+    margin-top: 40px;
+  }
 }

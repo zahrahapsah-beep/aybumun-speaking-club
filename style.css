@@ -358,6 +358,10 @@ a {
   .footer { padding: 0 20px; }
   .footer-brand { font-size: 34px; }
   .footer-credit { font-size: 13px; }
+
+  .event-info {
+    margin-top: 40px;
+  }
 }
 
 .event-info {
@@ -388,4 +392,10 @@ a {
 .event-info a:hover {
   background: rgba(255, 255, 255, 0.3);
   transform: translateY(-2px);
+  @media (hover: hover) {
+  .event-info a:hover {
+    background: rgba(255, 255, 255, 0.3);
+    transform: translateY(-2px);
+  }
+}
 }
